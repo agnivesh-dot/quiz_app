@@ -41,7 +41,7 @@ function Quiz() {
       try {
 
         const res =
-        await fetch("/src/data/questions.json");
+        await fetch("/questions.json");
 
         if (!res.ok) {
           throw new Error("Could not load JSON");
