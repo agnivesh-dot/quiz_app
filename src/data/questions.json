@@ -1,0 +1,131 @@
+[
+  {
+    "id": 1,
+    "question": "What does JSON stand for?",
+    "options": [
+      "JavaScript Object Notation",
+      "Java Standard Object Name",
+      "JavaScript Online Network",
+      "Java Serialised Object Name"
+    ],
+    "correct": 0,
+    "explanation": "JSON stands for JavaScript Object Notation."
+  },
+
+  {
+    "id": 2,
+    "question": "Which method is used to load JSON data in JavaScript?",
+    "options": [
+      "fetch()",
+      "load()",
+      "getData()",
+      "jsonLoad()"
+    ],
+    "correct": 0,
+    "explanation": "fetch() is used to request external resources like JSON."
+  },
+
+  {
+    "id": 3,
+    "question": "Which React Hook is used to store state?",
+    "options": [
+      "useState",
+      "useEffect",
+      "useRef",
+      "useFetch"
+    ],
+    "correct": 0,
+    "explanation": "useState is used for state management in React."
+  },
+
+  {
+    "id": 4,
+    "question": "Which React Hook runs code when component loads?",
+    "options": [
+      "useState",
+      "useEffect",
+      "useMemo",
+      "useCall"
+    ],
+    "correct": 1,
+    "explanation": "useEffect runs side effects like fetching data."
+  },
+
+  {
+    "id": 5,
+    "question": "Which method converts JSON into JavaScript object?",
+    "options": [
+      "JSON.stringify()",
+      "JSON.parse()",
+      "JSON.convert()",
+      "JSON.change()"
+    ],
+    "correct": 1,
+    "explanation": "JSON.parse() converts JSON string into JavaScript object."
+  },
+
+  {
+    "id": 6,
+    "question": "Which method converts JavaScript object into JSON string?",
+    "options": [
+      "JSON.parse()",
+      "JSON.stringify()",
+      "JSON.object()",
+      "JSON.data()"
+    ],
+    "correct": 1,
+    "explanation": "JSON.stringify() converts object into JSON string."
+  },
+
+  {
+    "id": 7,
+    "question": "Which function is used to delay execution in JavaScript?",
+    "options": [
+      "setTimeout()",
+      "delay()",
+      "wait()",
+      "pause()"
+    ],
+    "correct": 0,
+    "explanation": "setTimeout() executes code after a delay."
+  },
+
+  {
+    "id": 8,
+    "question": "Which array method is used to create elements in React repeatedly?",
+    "options": [
+      "filter()",
+      "map()",
+      "find()",
+      "push()"
+    ],
+    "correct": 1,
+    "explanation": "map() loops through array and creates JSX elements."
+  },
+
+  {
+    "id": 9,
+    "question": "Which command starts a Vite React development server?",
+    "options": [
+      "npm start",
+      "npm run dev",
+      "node app.js",
+      "react-start"
+    ],
+    "correct": 1,
+    "explanation": "npm run dev starts the Vite local development server."
+  },
+
+  {
+    "id": 10,
+    "question": "Why is useState better than normal variable in React?",
+    "options": [
+      "It updates UI automatically",
+      "It makes code shorter",
+      "It stores CSS",
+      "It runs only once"
+    ],
+    "correct": 0,
+    "explanation": "useState causes React to re-render when state changes."
+  }
+]

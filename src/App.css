@@ -1,0 +1,142 @@
+/* whole page */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+
+  background: linear-gradient(
+    135deg,
+    #74ebd5,
+    #acb6e5
+  );
+
+  min-height: 100vh;
+}
+
+
+/* main heading */
+
+.main-heading {
+  text-align: center;
+  margin-top: 30px;
+  color: white;
+  font-size: 42px;
+  letter-spacing: 3px;
+}
+
+
+/* quiz card */
+
+.card {
+  width: 550px;
+
+  margin: 50px auto;
+
+  padding: 30px;
+
+  background: white;
+
+  border-radius: 15px;
+
+  box-shadow: 0 4px 15px
+  rgba(0,0,0,0.2);
+
+  text-align: center;
+}
+
+
+/* question number */
+
+.card p {
+  font-size: 18px;
+  color: #555;
+}
+
+
+/* question */
+
+.card h2 {
+  margin-bottom: 25px;
+  color: #222;
+}
+
+
+/* buttons */
+
+button {
+  display: block;
+
+  width: 100%;
+
+  padding: 14px;
+
+  margin: 12px 0;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: #4f46e5;
+
+  color: white;
+
+  font-size: 16px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+
+/* hover effect */
+
+button:hover {
+  background: #3730a3;
+}
+
+
+/* correct answer */
+
+.correct {
+  background: #22c55e !important;
+}
+
+
+/* wrong answer */
+
+.wrong {
+  background: #ef4444 !important;
+}
+
+
+/* play again button */
+
+button:last-child {
+  margin-top: 20px;
+}
+
+
+/* explanation text */
+
+.card p:last-child {
+  margin-top: 20px;
+  font-style: italic;
+  color: #333;
+}
+
+
+/* mobile responsive */
+
+@media (max-width: 600px) {
+
+  .card {
+    width: 90%;
+    padding: 20px;
+  }
+
+  .main-heading {
+    font-size: 30px;
+  }
+
+}
